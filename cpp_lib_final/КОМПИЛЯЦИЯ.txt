@@ -1,0 +1,1 @@
+g++ -std=c++11 -shared -o libdetect2_1.dll exported2.cpp -I"C:/msys64/mingw64/include" -L"C:/msys64/mingw64/lib" -lpcre2-8
